@@ -1,0 +1,9 @@
+# Local agent/runtime artifacts
+.pi/
+.playwright-cli/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
